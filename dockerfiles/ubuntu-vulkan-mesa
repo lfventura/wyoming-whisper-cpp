@@ -14,7 +14,7 @@ RUN apt-get update && \
     && rm -rf /var/lib/apt/lists/*
 
 # Pinned to the latest whisper.cpp release; bump the tag (or --build-arg WHISPER_CPP_REF=<tag>) to update.
-ARG WHISPER_CPP_REF=v1.9.5
+ARG WHISPER_CPP_REF=v1.9.6
 RUN git clone --depth 1 --branch ${WHISPER_CPP_REF} https://github.com/ggml-org/whisper.cpp
 WORKDIR /whisper.cpp
 
